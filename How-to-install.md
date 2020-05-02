@@ -15,4 +15,4 @@ After you've downloaded the code extract the zip file.
 Open a command prompt and change the directory to the base directory. Once done type `npm install` and hit enter. This might take several minutes to install.
 
 ## 4 | Continue to "Setting up a discord developer Application"
-[Click here to continue](https://www.example.org) [WIP]
+[Click here to continue](https://github.com/AstroGD/ticketsystem/wiki/Set-up-a-Discord-developer-application)
