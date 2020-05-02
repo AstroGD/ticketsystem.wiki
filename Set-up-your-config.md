@@ -15,4 +15,4 @@ If you want to install the bot please follow these steps. If you have questions 
 - `custom_status`: If null the Bots status is `Ticket-System | [PREFIX]help`. If you want to change that enter a custom status with quotation marks
 
 ## Continue to "Start your bot"
-[Click here to continue](https://www.example.org) [WIP]
+[Click here to continue](https://github.com/AstroGD/ticketsystem/wiki/Start-your-bot)
