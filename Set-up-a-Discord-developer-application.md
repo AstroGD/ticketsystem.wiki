@@ -19,4 +19,4 @@ Visit the [Discord Developer Dashboard](https://discordapp.com/developers/applic
 **IMPORTANT!: Under NO circumstances should you EVER post this token publicly or to any person that you don't trust! With this token ANYONE can log into your bot and cause harm with the permission you give! If you accidentally leaked your token immediately regenereate it in the `bot` tab of your application!**
 
 ## 5 | Continue to "Set up your config"
-[Click here to continue](https://www.example.org) [WIP]
+[Click here to continue](https://github.com/AstroGD/ticketsystem/wiki/Set-up-your-config)
