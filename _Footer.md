@@ -1,0 +1,1 @@
+[(c) 2020 AstroGD Lukas Weber](https://www.astrogd.eu/en)
